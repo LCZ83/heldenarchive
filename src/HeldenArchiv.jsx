@@ -808,12 +808,14 @@ const LITURGY_TYPES = [
   { gottheit: 'Efferd', name: 'Hashnabiths Flehen', grad: 'II' },
   // Firun
   { gottheit: 'Firun', name: 'Firuns Einsicht', grad: 'IV' },
+  { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
   // Hesinde
   { gottheit: 'Hesinde', name: 'Argelions bannende Hand', grad: 'V' },
   { gottheit: 'Hesinde', name: 'Argelions Mantel', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Argelions Spiegel', grad: 'IV' },
   { gottheit: 'Hesinde', name: 'Aura der Form', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Blick der Weberin', grad: 'III' },
+  { gottheit: 'Hesinde', name: 'Ingalfs Alchimie', grad: 'IV' },
   // HSzint
   { gottheit: 'HSzint', name: 'Bindung der Schlange', grad: 'II' },
   { gottheit: 'HSzint', name: 'Elementwandlung', grad: 'II' },
@@ -835,6 +837,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Goldener Blick', grad: 'III' },
   { gottheit: 'Ingerimm', name: 'Heilige Schmiedeglut', grad: 'I' },
   { gottheit: 'Ingerimm', name: 'Herr über Feuer und Glut', grad: 'IV' },
+  { gottheit: 'Ingerimm', name: 'Ingerimms Zorn verschone uns', grad: 'V' },
   // Kamaluq
   { gottheit: 'Kamaluq', name: 'Ewiger Wächter', grad: 'V' },
   // Kor
@@ -860,6 +863,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Daradors Bann der Schatten', grad: 'IV' },
   { gottheit: 'Praios', name: 'Garafans Gleissende Schwingen', grad: 'V' },
   { gottheit: 'Praios', name: 'Goldene Rüstung', grad: 'II' },
+  { gottheit: 'Praios', name: 'Innere Ruhe', grad: 'I' },
   // Rahja
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
@@ -896,6 +900,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Harmoniesegen', grad: 'II' },
   { gottheit: 'Zwölfgötterkult', name: 'Heiliger Befehl', grad: 'II' },
   { gottheit: 'Zwölfgötterkult', name: 'Heilungssegen', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Indoktrination', grad: 'IV' },
+  { gottheit: 'Zwölfgötterkult', name: 'Initiation', grad: 'II' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
