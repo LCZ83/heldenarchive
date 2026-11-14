@@ -785,11 +785,13 @@ const SPELL_TYPES = [
 const LITURGY_TYPES = [
   // Aves
   { gottheit: 'Aves', name: 'Aller Welt Freund', grad: 'IV' },
+  { gottheit: 'Aves', name: 'Am Busen der Natur', grad: 'II' },
   { gottheit: 'Aves', name: 'Ein Freund in Zeiten der Not', grad: 'IV' },
   { gottheit: 'Aves', name: 'Freundliche Aufnahme', grad: 'III' },
   { gottheit: 'Aves', name: 'Frieden der Melodie', grad: 'I' },
   // Boron
   { gottheit: 'Boron', name: 'Bannfluch des Heiligen Khalid', grad: 'III' },
+  { gottheit: 'Boron', name: 'Bishdariels Angesicht', grad: 'II' },
   { gottheit: 'Boron', name: 'Bishdariels Auge', grad: 'II' },
   { gottheit: 'Boron', name: 'Bishdariels Warnung', grad: 'III' },
   { gottheit: 'Boron', name: 'Borons süsse Rache', grad: 'IV' },
@@ -814,7 +816,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Hesinde', name: 'Argelions Mantel', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Argelions Spiegel', grad: 'IV' },
   { gottheit: 'Hesinde', name: 'Aura der Form', grad: 'III' },
+  { gottheit: 'Hesinde', name: 'Blick and den klaren Himmel', grad: 'I' },
   { gottheit: 'Hesinde', name: 'Blick der Weberin', grad: 'III' },
+  { gottheit: 'Hesinde', name: 'Cereborns Handreichung', grad: 'II' },
   { gottheit: 'Hesinde', name: 'Ingalfs Alchimie', grad: 'IV' },
   // HSzint
   { gottheit: 'HSzint', name: 'Bindung der Schlange', grad: 'II' },
@@ -827,6 +831,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Allmacht der Lohe', grad: 'II' },
   { gottheit: 'Ingerimm', name: 'Anathema', grad: 'V' },
   { gottheit: 'Ingerimm', name: 'Angroschs Opfergabe', grad: 'II' },
+  { gottheit: 'Ingerimm', name: 'Angroschs Zorn', grad: 'III' },
   { gottheit: 'Ingerimm', name: 'Blick für das Handwerk', grad: 'II' },
   { gottheit: 'Ingerimm', name: 'Blick in die Flammen', grad: 'III' },
   { gottheit: 'Ingerimm', name: 'Blick in die Flammen', grad: 'III' },
@@ -861,6 +866,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
   { gottheit: 'Praios', name: 'Daradors Bann der Schatten', grad: 'IV' },
+  { gottheit: 'Praios', name: 'Daradors prüfender Blick', grad: 'III' },
+  { gottheit: 'Praios', name: 'Des Herren Goldener Mittag', grad: 'I' },
   { gottheit: 'Praios', name: 'Garafans Gleissende Schwingen', grad: 'V' },
   { gottheit: 'Praios', name: 'Goldene Rüstung', grad: 'II' },
   { gottheit: 'Praios', name: 'Innere Ruhe', grad: 'I' },
@@ -873,8 +880,15 @@ const LITURGY_TYPES = [
   { gottheit: 'Rondra', name: 'Ehrenhafter Zweikampf', grad: 'II' },
   { gottheit: 'Rondra', name: 'Grosser Weihesegen der Waffe', grad: 'VI' },
   // Tairach
+  { gottheit: 'Tairach', name: 'Auge der wartenden Seelen', grad: 'II' },
+  { gottheit: 'Tairach', name: 'Bann der Geisterkräfte', grad: 'IV' },
+  { gottheit: 'Tairach', name: 'Blick auf das Geisterwirken', grad: 'II' },
+  { gottheit: 'Tairach', name: 'Blick durch Tairachs Augen', grad: 'III' },
+  { gottheit: 'Tairach', name: 'Blick in die Erinnerung', grad: 'II' },
   { gottheit: 'Tairach', name: 'Ewiges Wissen', grad: 'V' },
-  // Tairach
+  // Travia
+  { gottheit: 'Travia', name: 'Der Gänsemutter warmes Nest', grad: 'II' },
+  { gottheit: 'Travia', name: 'Dythlinds Wandeln im Feuer', grad: 'II' },
   { gottheit: 'Travia', name: 'Gemeinschaft der treuen Gefährten', grad: 'II' },
   { gottheit: 'Travia', name: 'Grosse Weihe des Heimsteins', grad: 'VI' },
   { gottheit: 'Travia', name: 'Grosser Speisesegen', grad: 'III' },
