@@ -789,6 +789,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Aves', name: 'Ein Freund in Zeiten der Not', grad: 'IV' },
   { gottheit: 'Aves', name: 'Freundliche Aufnahme', grad: 'III' },
   { gottheit: 'Aves', name: 'Frieden der Melodie', grad: 'I' },
+  { gottheit: 'Aves', name: 'Nimmermüde Wanderschaft', grad: 'II' },
   // Boron
   { gottheit: 'Boron', name: 'Bannfluch des Heiligen Khalid', grad: 'III' },
   { gottheit: 'Boron', name: 'Bishdariels Angesicht', grad: 'II' },
@@ -800,6 +801,11 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Hauch Borons', grad: 'III' },
   { gottheit: 'Boron', name: 'Kleine Liturgie des Heiligen Nemekath', grad: 'II' },
   { gottheit: 'Boron', name: 'Kräutersegen des Heiligen Nemekath', grad: 'II' },
+  { gottheit: 'Boron', name: 'Marbos Geisterblick', grad: 'II' },
+  { gottheit: 'Boron', name: 'Marbos Geleit', grad: 'V' },
+  { gottheit: 'Boron', name: 'Nemekaths Geisterblick', grad: 'II' },
+  { gottheit: 'Boron', name: 'Nemekaths Zwiesprache', grad: 'IV' },
+  { gottheit: 'Boron', name: 'Noionas Zuspruch', grad: 'III' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
   { gottheit: 'Efferd', name: 'Anrufung Nuiannas', grad: 'III' },
@@ -811,6 +817,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Efferd', name: 'Gesegneter Fang', grad: 'II' },
   { gottheit: 'Efferd', name: 'Gruss des Versunkenen', grad: 'IV' },
   { gottheit: 'Efferd', name: 'Hashnabiths Flehen', grad: 'II' },
+  { gottheit: 'Efferd', name: 'Mannschaftssegen', grad: 'III' },
   // Firun
   { gottheit: 'Firun', name: 'Firuns Einsicht', grad: 'IV' },
   { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
@@ -849,6 +856,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Ingerimms Zorn verschone uns', grad: 'V' },
   { gottheit: 'Ingerimm', name: 'Lagorax Hammer rufen', grad: 'V' },
   { gottheit: 'Ingerimm', name: 'Licht des verborgenen Pfades', grad: 'II' },
+  { gottheit: 'Ingerimm', name: 'Meisterstück', grad: 'V' },
   // Kamaluq
   { gottheit: 'Kamaluq', name: 'Ewiger Wächter', grad: 'V' },
   { gottheit: 'Kamaluq', name: 'Erlösungs des Tapams', grad: 'IV' },
@@ -859,10 +867,12 @@ const LITURGY_TYPES = [
   { gottheit: 'Kamaluq', name: 'Kleines Tabu', grad: 'I' },
   // Kor
   { gottheit: 'Kor', name: 'Eherne Kraft - lodernder Zorn', grad: 'VI' },
+  { gottheit: 'Kor', name: 'Neun Streiche in Einem', grad: 'I' },
   // Nandus
   { gottheit: 'Nandus', name: 'Ein Bild für die Ewigkeit', grad: 'II' },
   { gottheit: 'Nandus', name: 'Entzug von Nandus Gaben', grad: 'II' },
   { gottheit: 'Nandus', name: 'Hoftag der Sprachen', grad: 'II' },
+  { gottheit: 'Nandus', name: 'Nandus Schriftkenntnis', grad: 'III' },
   // Peraine
   { gottheit: 'Peraine', name: 'Anrufung der Erdkraft', grad: 'II' },
   { gottheit: 'Peraine', name: 'Dreifacher Saatsegen', grad: 'III' },
@@ -882,6 +892,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Phex', name: 'Buchprüfung', grad: 'III' },
   { gottheit: 'Phex', name: 'Graues Siegel', grad: 'III' },
   { gottheit: 'Phex', name: 'Lug und Trug', grad: 'III' },
+  { gottheit: 'Phex', name: 'Mondsilberzunge', grad: 'III' },
   // Praios
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
@@ -952,6 +963,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Indoktrination', grad: 'IV' },
   { gottheit: 'Zwölfgötterkult', name: 'Initiation', grad: 'II' },
   { gottheit: 'Zwölfgötterkult', name: 'Konsekration', grad: 'V' },
+  { gottheit: 'Zwölfgötterkult', name: 'Märtyrersegen', grad: 'I' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
