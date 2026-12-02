@@ -818,6 +818,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Efferd', name: 'Gruss des Versunkenen', grad: 'IV' },
   { gottheit: 'Efferd', name: 'Hashnabiths Flehen', grad: 'II' },
   { gottheit: 'Efferd', name: 'Mannschaftssegen', grad: 'III' },
+  { gottheit: 'Efferd', name: 'Quellsegen', grad: 'III' },
   // Firun
   { gottheit: 'Firun', name: 'Firuns Einsicht', grad: 'IV' },
   { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
@@ -865,6 +866,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Kamaluq', name: 'Kamaluqs unerbitterlicher Speer', grad: 'III' },
   { gottheit: 'Kamaluq', name: 'Kamaluqs Fluch', grad: 'IV' },
   { gottheit: 'Kamaluq', name: 'Kleines Tabu', grad: 'I' },
+  { gottheit: 'Kamaluq', name: 'Obarans Bannstrahl', grad: 'V' },
   // Kor
   { gottheit: 'Kor', name: 'Eherne Kraft - lodernder Zorn', grad: 'VI' },
   { gottheit: 'Kor', name: 'Neun Streiche in Einem', grad: 'I' },
@@ -886,6 +888,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Kleiner Giftbann', grad: 'II' },
   { gottheit: 'Peraine', name: 'Kräftigung der Schwachen und Versehrten', grad: 'V' },
   { gottheit: 'Peraine', name: 'Lohn des Unverzagten', grad: 'II' },
+  { gottheit: 'Peraine', name: 'Parinors Vermächtnis', grad: 'III' },
+  { gottheit: 'Peraine', name: 'Peraines Pflanzengespür', grad: 'II' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
@@ -893,6 +897,14 @@ const LITURGY_TYPES = [
   { gottheit: 'Phex', name: 'Graues Siegel', grad: 'III' },
   { gottheit: 'Phex', name: 'Lug und Trug', grad: 'III' },
   { gottheit: 'Phex', name: 'Mondsilberzunge', grad: 'III' },
+  { gottheit: 'Phex', name: 'Phexens Augenzwinkern', grad: 'III' },
+  { gottheit: 'Phex', name: 'Phexens Elsterflug', grad: 'III' },
+  { gottheit: 'Phex', name: 'Phexens Kunstverstand', grad: 'II' },
+  { gottheit: 'Phex', name: 'Phexens Meisterschlüssel', grad: 'V' },
+  { gottheit: 'Phex', name: 'Phexens Nebelleib', grad: 'IV' },
+  { gottheit: 'Phex', name: 'Phexens Schatten', grad: 'V' },
+  { gottheit: 'Phex', name: 'Phexens Sternenwurf', grad: 'IV' },
+  { gottheit: 'Phex', name: 'Phexens wunderbare Verständigung', grad: 'II' },
   // Praios
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
@@ -904,6 +916,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Goldene Rüstung', grad: 'II' },
   { gottheit: 'Praios', name: 'Innere Ruhe', grad: 'I' },
   { gottheit: 'Praios', name: 'Licht des Herrn', grad: 'III' },
+  { gottheit: 'Praios', name: 'Praios Magiebann', grad: 'IV' },
+  { gottheit: 'Praios', name: 'Praios Mahnung', grad: 'III' },
+  { gottheit: 'Praios', name: 'Purgation', grad: 'III' },
   // Rahja
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
@@ -964,6 +979,10 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Initiation', grad: 'II' },
   { gottheit: 'Zwölfgötterkult', name: 'Konsekration', grad: 'V' },
   { gottheit: 'Zwölfgötterkult', name: 'Märtyrersegen', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Objektsegen', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Objektweihe', grad: 'II' },
+  { gottheit: 'Zwölfgötterkult', name: 'Ordination', grad: 'IV' },
+  { gottheit: 'Zwölfgötterkult', name: 'Prophezeiung', grad: 'I' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
