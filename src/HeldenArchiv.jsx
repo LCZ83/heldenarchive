@@ -847,6 +847,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Heilige Schmiedeglut', grad: 'I' },
   { gottheit: 'Ingerimm', name: 'Herr über Feuer und Glut', grad: 'IV' },
   { gottheit: 'Ingerimm', name: 'Ingerimms Zorn verschone uns', grad: 'V' },
+  { gottheit: 'Ingerimm', name: 'Lagorax Hammer rufen', grad: 'V' },
+  { gottheit: 'Ingerimm', name: 'Licht des verborgenen Pfades', grad: 'II' },
   // Kamaluq
   { gottheit: 'Kamaluq', name: 'Ewiger Wächter', grad: 'V' },
   { gottheit: 'Kamaluq', name: 'Erlösungs des Tapams', grad: 'IV' },
@@ -873,11 +875,13 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Kälbchensegen', grad: 'I' },
   { gottheit: 'Peraine', name: 'Kleiner Giftbann', grad: 'II' },
   { gottheit: 'Peraine', name: 'Kräftigung der Schwachen und Versehrten', grad: 'V' },
+  { gottheit: 'Peraine', name: 'Lohn des Unverzagten', grad: 'II' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
   { gottheit: 'Phex', name: 'Buchprüfung', grad: 'III' },
   { gottheit: 'Phex', name: 'Graues Siegel', grad: 'III' },
+  { gottheit: 'Phex', name: 'Lug und Trug', grad: 'III' },
   // Praios
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
@@ -888,11 +892,13 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Gilborns heilige Aura', grad: 'III' },
   { gottheit: 'Praios', name: 'Goldene Rüstung', grad: 'II' },
   { gottheit: 'Praios', name: 'Innere Ruhe', grad: 'I' },
+  { gottheit: 'Praios', name: 'Licht des Herrn', grad: 'III' },
   // Rahja
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
   { gottheit: 'Rahja', name: 'Heiliges Liebesspiel', grad: 'II' },
   { gottheit: 'Rahja', name: 'Khablas makelloser Leib', grad: 'V' },
+  { gottheit: 'Rahja', name: 'Levthans Fesseln', grad: 'III' },
   // Rondra
   { gottheit: 'Rondra', name: 'Achmadayan ankhrellah alnurach Shaitanim', grad: 'VI' },
   { gottheit: 'Rondra', name: 'Ehrenhafter Zweikampf', grad: 'II' },
