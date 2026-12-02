@@ -798,6 +798,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Etilias Gnade', grad: 'III' },
   { gottheit: 'Boron', name: 'Etilias Zeit der Meditation', grad: 'I' },
   { gottheit: 'Boron', name: 'Hauch Borons', grad: 'III' },
+  { gottheit: 'Boron', name: 'Kleine Liturgie des Heiligen Nemekath', grad: 'II' },
+  { gottheit: 'Boron', name: 'Kräutersegen des Heiligen Nemekath', grad: 'II' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
   { gottheit: 'Efferd', name: 'Anrufung Nuiannas', grad: 'III' },
@@ -850,6 +852,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Kamaluq', name: 'Erlösungs des Tapams', grad: 'IV' },
   { gottheit: 'Kamaluq', name: 'Grosses Tabu', grad: 'V' },
   { gottheit: 'Kamaluq', name: 'Heilung des Tapams', grad: 'III' },
+  { gottheit: 'Kamaluq', name: 'Kamaluqs unerbitterlicher Speer', grad: 'III' },
+  { gottheit: 'Kamaluq', name: 'Kamaluqs Fluch', grad: 'IV' },
+  { gottheit: 'Kamaluq', name: 'Kleines Tabu', grad: 'I' },
   // Kor
   { gottheit: 'Kor', name: 'Eherne Kraft - lodernder Zorn', grad: 'VI' },
   // Nandus
@@ -865,6 +870,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Grosse Seelenwaschung', grad: 'III' },
   { gottheit: 'Peraine', name: 'Grosse Giftbann', grad: 'III' },
   { gottheit: 'Peraine', name: 'Heilige Salbung der Peraine', grad: 'V' },
+  { gottheit: 'Peraine', name: 'Kälbchensegen', grad: 'I' },
+  { gottheit: 'Peraine', name: 'Kleiner Giftbann', grad: 'II' },
+  { gottheit: 'Peraine', name: 'Kräftigung der Schwachen und Versehrten', grad: 'V' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
@@ -884,6 +892,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
   { gottheit: 'Rahja', name: 'Heiliges Liebesspiel', grad: 'II' },
+  { gottheit: 'Rahja', name: 'Khablas makelloser Leib', grad: 'V' },
   // Rondra
   { gottheit: 'Rondra', name: 'Achmadayan ankhrellah alnurach Shaitanim', grad: 'VI' },
   { gottheit: 'Rondra', name: 'Ehrenhafter Zweikampf', grad: 'II' },
@@ -910,10 +919,12 @@ const LITURGY_TYPES = [
   { gottheit: 'Travia', name: 'Grosser Speisesegen', grad: 'III' },
   { gottheit: 'Travia', name: 'Hausfrieden', grad: 'III' },
   { gottheit: 'Travia', name: 'Grosser Reisesegen', grad: 'III' },
+  { gottheit: 'Travia', name: 'Kleine Segnung des Heimsteins', grad: 'II' },
   // Tsa
   { gottheit: 'Tsa', name: 'Aura des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Flagge des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Haut des Chamäleons', grad: 'III' },
+  { gottheit: 'Tsa', name: 'Kirschblütenregen', grad: 'II' },
   // Zsahh
   { gottheit: 'Zsahh', name: 'Alte Schuppen', grad: 'III' },
   { gottheit: 'Zsahh', name: 'Eidechsenhaut', grad: 'III' },
@@ -934,6 +945,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Heilungssegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Indoktrination', grad: 'IV' },
   { gottheit: 'Zwölfgötterkult', name: 'Initiation', grad: 'II' },
+  { gottheit: 'Zwölfgötterkult', name: 'Konsekration', grad: 'V' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
