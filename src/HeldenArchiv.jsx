@@ -796,6 +796,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Bishdariels Warnung', grad: 'III' },
   { gottheit: 'Boron', name: 'Borons süsse Rache', grad: 'IV' },
   { gottheit: 'Boron', name: 'Etilias Gnade', grad: 'III' },
+  { gottheit: 'Boron', name: 'Etilias Zeit der Meditation', grad: 'I' },
   { gottheit: 'Boron', name: 'Hauch Borons', grad: 'III' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
@@ -819,6 +820,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Hesinde', name: 'Blick and den klaren Himmel', grad: 'I' },
   { gottheit: 'Hesinde', name: 'Blick der Weberin', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Cereborns Handreichung', grad: 'II' },
+  { gottheit: 'Hesinde', name: 'Hesindes Fingerzeig', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Ingalfs Alchimie', grad: 'IV' },
   // HSzint
   { gottheit: 'HSzint', name: 'Bindung der Schlange', grad: 'II' },
@@ -845,6 +847,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Ingerimms Zorn verschone uns', grad: 'V' },
   // Kamaluq
   { gottheit: 'Kamaluq', name: 'Ewiger Wächter', grad: 'V' },
+  { gottheit: 'Kamaluq', name: 'Erlösungs des Tapams', grad: 'IV' },
+  { gottheit: 'Kamaluq', name: 'Grosses Tabu', grad: 'V' },
+  { gottheit: 'Kamaluq', name: 'Heilung des Tapams', grad: 'III' },
   // Kor
   { gottheit: 'Kor', name: 'Eherne Kraft - lodernder Zorn', grad: 'VI' },
   // Nandus
@@ -857,6 +862,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Fünfte Lobpreisung des Frühlings', grad: 'V' },
   { gottheit: 'Peraine', name: 'Fürbitte des Heiligen Therbun', grad: 'III' },
   { gottheit: 'Peraine', name: 'Gleichklang des Geistes', grad: 'IV' },
+  { gottheit: 'Peraine', name: 'Grosse Seelenwaschung', grad: 'III' },
+  { gottheit: 'Peraine', name: 'Grosse Giftbann', grad: 'III' },
+  { gottheit: 'Peraine', name: 'Heilige Salbung der Peraine', grad: 'V' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
@@ -869,6 +877,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Daradors prüfender Blick', grad: 'III' },
   { gottheit: 'Praios', name: 'Des Herren Goldener Mittag', grad: 'I' },
   { gottheit: 'Praios', name: 'Garafans Gleissende Schwingen', grad: 'V' },
+  { gottheit: 'Praios', name: 'Gilborns heilige Aura', grad: 'III' },
   { gottheit: 'Praios', name: 'Goldene Rüstung', grad: 'II' },
   { gottheit: 'Praios', name: 'Innere Ruhe', grad: 'I' },
   // Rahja
@@ -879,13 +888,20 @@ const LITURGY_TYPES = [
   { gottheit: 'Rondra', name: 'Achmadayan ankhrellah alnurach Shaitanim', grad: 'VI' },
   { gottheit: 'Rondra', name: 'Ehrenhafter Zweikampf', grad: 'II' },
   { gottheit: 'Rondra', name: 'Grosser Weihesegen der Waffe', grad: 'VI' },
+  // Swafnir
+  { gottheit: 'Swafnir', name: 'Gesang der Wale', grad: 'II' },
   // Tairach
   { gottheit: 'Tairach', name: 'Auge der wartenden Seelen', grad: 'II' },
   { gottheit: 'Tairach', name: 'Bann der Geisterkräfte', grad: 'IV' },
   { gottheit: 'Tairach', name: 'Blick auf das Geisterwirken', grad: 'II' },
   { gottheit: 'Tairach', name: 'Blick durch Tairachs Augen', grad: 'III' },
   { gottheit: 'Tairach', name: 'Blick in die Erinnerung', grad: 'II' },
+  { gottheit: 'Tairach', name: 'Entzug des Wissens', grad: 'II' },
   { gottheit: 'Tairach', name: 'Ewiges Wissen', grad: 'V' },
+  { gottheit: 'Tairach', name: 'Geistermantel', grad: 'III' },
+  { gottheit: 'Tairach', name: 'Gorfangs Fluch', grad: 'IV' },
+  { gottheit: 'Tairach', name: 'Grispelz Ackersegen', grad: 'III' },
+  { gottheit: 'Tairach', name: 'Grispelz Fruchtbarkeit', grad: 'IV' },
   // Travia
   { gottheit: 'Travia', name: 'Der Gänsemutter warmes Nest', grad: 'II' },
   { gottheit: 'Travia', name: 'Dythlinds Wandeln im Feuer', grad: 'II' },
@@ -893,9 +909,11 @@ const LITURGY_TYPES = [
   { gottheit: 'Travia', name: 'Grosse Weihe des Heimsteins', grad: 'VI' },
   { gottheit: 'Travia', name: 'Grosser Speisesegen', grad: 'III' },
   { gottheit: 'Travia', name: 'Hausfrieden', grad: 'III' },
+  { gottheit: 'Travia', name: 'Grosser Reisesegen', grad: 'III' },
   // Tsa
   { gottheit: 'Tsa', name: 'Aura des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Flagge des Regenbogens', grad: 'III' },
+  { gottheit: 'Tsa', name: 'Haut des Chamäleons', grad: 'III' },
   // Zsahh
   { gottheit: 'Zsahh', name: 'Alte Schuppen', grad: 'III' },
   { gottheit: 'Zsahh', name: 'Eidechsenhaut', grad: 'III' },
