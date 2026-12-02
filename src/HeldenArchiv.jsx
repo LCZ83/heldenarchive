@@ -806,6 +806,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Nemekaths Geisterblick', grad: 'II' },
   { gottheit: 'Boron', name: 'Nemekaths Zwiesprache', grad: 'IV' },
   { gottheit: 'Boron', name: 'Noionas Zuspruch', grad: 'III' },
+  { gottheit: 'Boron', name: 'Ruf in Borons Arme', grad: 'II' },
+  { gottheit: 'Boron', name: 'Ruf zur Ruhe', grad: 'I' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
   { gottheit: 'Efferd', name: 'Anrufung Nuiannas', grad: 'III' },
@@ -819,6 +821,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Efferd', name: 'Hashnabiths Flehen', grad: 'II' },
   { gottheit: 'Efferd', name: 'Mannschaftssegen', grad: 'III' },
   { gottheit: 'Efferd', name: 'Quellsegen', grad: 'III' },
+  { gottheit: 'Efferd', name: 'Ruf der Gefährten', grad: 'II' },
   // Firun
   { gottheit: 'Firun', name: 'Firuns Einsicht', grad: 'IV' },
   { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
@@ -925,10 +928,23 @@ const LITURGY_TYPES = [
   { gottheit: 'Rahja', name: 'Heiliges Liebesspiel', grad: 'II' },
   { gottheit: 'Rahja', name: 'Khablas makelloser Leib', grad: 'V' },
   { gottheit: 'Rahja', name: 'Levthans Fesseln', grad: 'III' },
+  { gottheit: 'Rahja', name: 'Rahjalinas Kuss', grad: 'IV' },
+  { gottheit: 'Rahja', name: 'Rahjalinas Weinranke', grad: 'III' },
+  { gottheit: 'Rahja', name: 'Rahjas Erquickung', grad: 'I' },
+  { gottheit: 'Rahja', name: 'Rahjas Fest der Freude', grad: 'III' },
+  { gottheit: 'Rahja', name: 'Rahjas Freiheit', grad: 'IV' },
+  { gottheit: 'Rahja', name: 'Rahjas geheiligter Wein', grad: 'IV' },
+  { gottheit: 'Rahja', name: 'Rahjas heitere Gelassenheit', grad: 'III' },
+  { gottheit: 'Rahja', name: 'Rahjas Rauschsegen', grad: 'II' },
+  { gottheit: 'Rahja', name: 'Rahjas Schoss', grad: 'IV' },
+  { gottheit: 'Rahja', name: 'Rahjas Sinnlichkeit', grad: 'VI' },
+  { gottheit: 'Rahja', name: 'Reichung des Amethyst', grad: 'I' },
   // Rondra
   { gottheit: 'Rondra', name: 'Achmadayan ankhrellah alnurach Shaitanim', grad: 'VI' },
   { gottheit: 'Rondra', name: 'Ehrenhafter Zweikampf', grad: 'II' },
   { gottheit: 'Rondra', name: 'Grosser Weihesegen der Waffe', grad: 'VI' },
+  { gottheit: 'Rondra', name: 'Rondras Hochzeit', grad: 'IV' },
+  { gottheit: 'Rondra', name: 'Rondras wundersame Rüstung', grad: 'V' },
   // Swafnir
   { gottheit: 'Swafnir', name: 'Gesang der Wale', grad: 'II' },
   // Tairach
@@ -952,6 +968,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Travia', name: 'Hausfrieden', grad: 'III' },
   { gottheit: 'Travia', name: 'Grosser Reisesegen', grad: 'III' },
   { gottheit: 'Travia', name: 'Kleine Segnung des Heimsteins', grad: 'II' },
+  { gottheit: 'Travia', name: 'Reisesegen', grad: 'II' },
   // Tsa
   { gottheit: 'Tsa', name: 'Aura des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Flagge des Regenbogens', grad: 'III' },
