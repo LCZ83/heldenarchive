@@ -835,6 +835,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
   { gottheit: 'Firun', name: 'Schneesturm/Eissturm', grad: 'V' },
   { gottheit: 'Firun', name: 'Sichere Wanderung im Schnee', grad: 'II' },
+  { gottheit: 'Firun', name: 'Trophäe erhalten', grad: 'II' },
   // Himmelswölfe
   { gottheit: 'Himmelswölfe', name: 'Gorfangs Fluch', grad: 'IV' },
   { gottheit: 'Himmelswölfe', name: 'Grispelz Ackersegen', grad: 'III' },
@@ -865,6 +866,8 @@ const LITURGY_TYPES = [
   // Ifirn
   { gottheit: 'Ifirn', name: 'Geteiltes Leid', grad: 'II' },
   { gottheit: 'Ifirn', name: 'Hilfe in der Not', grad: 'II' },
+  { gottheit: 'Ifirn', name: 'Tierempathie', grad: 'II' },
+  { gottheit: 'Ifirn', name: 'Tiersprache', grad: 'III' },
   // Ingerimm
   { gottheit: 'Ingerimm', name: 'Allmacht der Lohe', grad: 'II' },
   { gottheit: 'Ingerimm', name: 'Anathema', grad: 'V' },
@@ -896,6 +899,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Kamaluq', name: 'Kleines Tabu', grad: 'I' },
   { gottheit: 'Kamaluq', name: 'Obarans Bannstrahl', grad: 'V' },
   { gottheit: 'Kamaluq', name: 'Sippenfluch', grad: 'IV' },
+  { gottheit: 'Kamaluq', name: 'Tabu', grad: 'III' },
   // Kor
   { gottheit: 'Kor', name: 'Eherne Kraft - lodernder Zorn', grad: 'VI' },
   { gottheit: 'Kor', name: 'Neun Streiche in Einem', grad: 'I' },
@@ -921,6 +925,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Peraines Pflanzengespür', grad: 'II' },
   { gottheit: 'Peraine', name: 'Segen der Heiligen Theria', grad: 'VI' },
   { gottheit: 'Peraine', name: 'Speisung der Bedürftigen', grad: 'I' },
+  { gottheit: 'Peraine', name: 'Therbuns Erkenntnis', grad: 'I' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
@@ -984,6 +989,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Rondra', name: 'Segen des Heiligen Hluthar', grad: 'IV' },
   { gottheit: 'Rondra', name: 'Segnung der Schlacht', grad: 'V' },
   { gottheit: 'Rondra', name: 'Segnung der Stählernen Stirn', grad: 'I' },
+  { gottheit: 'Rondra', name: 'Thalionmels Schlachtgesang', grad: 'III' },
   // Swafnir
   { gottheit: 'Swafnir', name: 'Gesang der Wale', grad: 'II' },
   { gottheit: 'Swafnir', name: 'Swafnirs Ruhelied', grad: 'I' },
@@ -996,6 +1002,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Tairach', name: 'Entzug des Wissens', grad: 'II' },
   { gottheit: 'Tairach', name: 'Ewiges Wissen', grad: 'V' },
   { gottheit: 'Tairach', name: 'Geistermantel', grad: 'III' },
+  { gottheit: 'Tairach', name: 'Tairachs Fluch', grad: 'IV' },
   // Travia
   { gottheit: 'Travia', name: 'Der Gänsemutter warmes Nest', grad: 'II' },
   { gottheit: 'Travia', name: 'Dythlinds Wandeln im Feuer', grad: 'II' },
@@ -1009,11 +1016,20 @@ const LITURGY_TYPES = [
   { gottheit: 'Travia', name: 'Segen des Heiligen Badilak', grad: 'III' },
   { gottheit: 'Travia', name: 'Segnung des Heimes', grad: 'III' },
   { gottheit: 'Travia', name: 'Speisung der hungernden Seele', grad: 'II' },
+  { gottheit: 'Travia', name: 'Travias Gebet der sicheren Zuflucht', grad: 'V' },
+  { gottheit: 'Travia', name: 'Travias Gebet der verborgenen Halle', grad: 'VI' },
+  { gottheit: 'Travia', name: 'Travinians Segen der Schwelle', grad: 'III' },
   // Tsa
   { gottheit: 'Tsa', name: 'Aura des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Flagge des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Haut des Chamäleons', grad: 'III' },
   { gottheit: 'Tsa', name: 'Kirschblütenregen', grad: 'II' },
+  { gottheit: 'Tsa', name: 'Tsas ewige Jugend', grad: 'VI' },
+  { gottheit: 'Tsa', name: 'Tsas Heiliges Lebensgeschenk', grad: 'V' },
+  { gottheit: 'Tsa', name: 'Tsas Lebensschutz', grad: 'IV' },
+  { gottheit: 'Tsa', name: 'Tsas Segensreicher Neuanfang', grad: 'II' },
+  { gottheit: 'Tsa', name: 'Tsas Wunderbare Erneuerung', grad: 'V' },
+  { gottheit: 'Tsa', name: 'Tsas Wundersame Fruchtbarkeit', grad: 'IV' },
   // Zwölfgötterkult
   { gottheit: 'Zwölfgötterkult', name: 'Eidsegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Exkommunikation', grad: 'III' },
@@ -1040,6 +1056,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Schutzsegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Seelenprüfung', grad: 'III' },
   { gottheit: 'Zwölfgötterkult', name: 'Speisesegen', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Tiergestalt', grad: 'III' },
+  { gottheit: 'Zwölfgötterkult', name: 'Tranksegen', grad: 'I' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
