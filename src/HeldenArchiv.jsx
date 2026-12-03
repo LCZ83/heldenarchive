@@ -1101,6 +1101,14 @@ function liturgyKategorie(liturgy) {
 // (typical core values). `leveled: true` marks advantages bought in steps,
 // where the listed GP is the per-step cost. Users can override GP per entry.
 const VORTEIL_TYPES = [
+  // Klerikal   
+  { kategorie: 'Klerikal', name: 'Besseelte Knochenkeule', gp: '?'},
+  { kategorie: 'Klerikal', name: 'Ererbte Knochenkeule', gp: '?'},
+  { kategorie: 'Klerikal', name: 'Geweiht [Angrosch/Gravesh]', gp: '16'},
+  { kategorie: 'Klerikal', name: 'Geweiht [nicht-alveranische Gottheit]', gp: '12'},
+  { kategorie: 'Klerikal', name: 'Geweiht [Hranga]', gp: '16'},
+  { kategorie: 'Klerikal', name: 'Geweiht [zwölfgöttliche Kirche]', gp: '17'},
+  { kategorie: 'Klerikal', name: 'Wolfskind', gp: '15'},
   // Körperlich  
   { kategorie: 'Körperlich', name: 'Ausdauernd', gp: '1', leveled: true},
   { kategorie: 'Körperlich', name: 'Balance', gp: '10' },
