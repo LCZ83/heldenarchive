@@ -814,6 +814,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Segen der Heiligen Noiona', grad: 'III' },
   { gottheit: 'Boron', name: 'Segen der Heiligen Velvenya', grad: 'III' },
   { gottheit: 'Boron', name: 'Siegel Borons', grad: 'III' },
+  { gottheit: 'Boron', name: 'Weihe der letzten Ruhestatt', grad: 'II' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
   { gottheit: 'Efferd', name: 'Anrufung Nuiannas', grad: 'III' },
@@ -837,6 +838,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Firun', name: 'Schneesturm/Eissturm', grad: 'V' },
   { gottheit: 'Firun', name: 'Sichere Wanderung im Schnee', grad: 'II' },
   { gottheit: 'Firun', name: 'Trophäe erhalten', grad: 'II' },
+  { gottheit: 'Firun', name: 'Weisung des Himmels', grad: 'I' },
+  { gottheit: 'Firun', name: 'Winterschlaf', grad: 'IV' },
+  { gottheit: 'Firun', name: 'Zuflucht finden', grad: 'II' },
   // Himmelswölfe
   { gottheit: 'Himmelswölfe', name: 'Gorfangs Fluch', grad: 'IV' },
   { gottheit: 'Himmelswölfe', name: 'Grispelz Ackersegen', grad: 'III' },
@@ -860,6 +864,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Hesinde', name: 'Sprechende Symbole', grad: 'I' },
   { gottheit: 'Hesinde', name: 'Unverstellter Blick', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Versiegeltes Wissen', grad: 'III' },
+  { gottheit: 'Hesinde', name: 'Wandeln in Hesindes Hain', grad: 'V' },
   // HRanga
   { gottheit: 'Hranga', name: 'Alte Schuppen', grad: 'III' },
   { gottheit: 'HRanga', name: 'Bindung der Schlange', grad: 'II' },
@@ -867,6 +872,7 @@ const LITURGY_TYPES = [
   { gottheit: 'HRanga', name: 'Elementwandlung', grad: 'II' },
   { gottheit: 'HRanga', name: 'Gift der Erkenntnis', grad: 'II' },
   { gottheit: 'HRanga', name: 'Schutz des Geleges', grad: 'II' },
+  { gottheit: 'HRanga', name: 'Wunderbarer Geschlechterwandel', grad: 'III' },
   // Ifirn
   { gottheit: 'Ifirn', name: 'Geteiltes Leid', grad: 'II' },
   { gottheit: 'Ifirn', name: 'Hilfe in der Not', grad: 'II' },
@@ -896,6 +902,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Ingerimm', name: 'Unterfand des Heiligen Rhys', grad: 'IV' },
   { gottheit: 'Ingerimm', name: 'Vertrauter der Flamme', grad: 'II' },
   { gottheit: 'Ingerimm', name: 'Vertrauter des Felsens', grad: 'II' },
+  { gottheit: 'Ingerimm', name: 'Waliburias Wehr', grad: 'III' },
+  { gottheit: 'Ingerimm', name: 'Weihe der Ewigen Flamme', grad: 'IV' },
   // Kamaluq
   { gottheit: 'Kamaluq', name: 'Ewiger Wächter', grad: 'V' },
   { gottheit: 'Kamaluq', name: 'Erlösungs des Tapams', grad: 'IV' },
@@ -933,6 +941,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Peraine', name: 'Segen der Heiligen Theria', grad: 'VI' },
   { gottheit: 'Peraine', name: 'Speisung der Bedürftigen', grad: 'I' },
   { gottheit: 'Peraine', name: 'Therbuns Erkenntnis', grad: 'I' },
+  { gottheit: 'Peraine', name: 'Wundsegen', grad: 'II' },
   // Phex
   { gottheit: 'Phex', name: 'Auge des Händlers', grad: 'II' },
   { gottheit: 'Phex', name: 'Auge des Mondes', grad: 'II' },
@@ -954,6 +963,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Phex', name: 'Sternenspur', grad: 'II' },
   { gottheit: 'Phex', name: 'Sternenstaub', grad: 'II' },
   { gottheit: 'Phex', name: 'Verborgen wie der Neumond', grad: 'III' },
+  { gottheit: 'Phex', name: 'Weg des Fuchses', grad: 'I' },
   // Praios
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
@@ -972,6 +982,9 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Ucuris Geleit', grad: 'I' },
   { gottheit: 'Praios', name: 'Urischars ordnender Blick', grad: 'III' },
   { gottheit: 'Praios', name: 'Vertreibung des Dunkelsinns', grad: 'IV' },
+  { gottheit: 'Praios', name: 'Wille zur Wahrheit', grad: 'IV' },
+  { gottheit: 'Praios', name: 'Wort der Wahrheit', grad: 'II' },
+  { gottheit: 'Praios', name: 'Zerschmetternder Bannstrahl', grad: 'V' },
   // Rahja
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
@@ -1041,6 +1054,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Tsa', name: 'Tsas Segensreicher Neuanfang', grad: 'II' },
   { gottheit: 'Tsa', name: 'Tsas Wunderbare Erneuerung', grad: 'V' },
   { gottheit: 'Tsa', name: 'Tsas Wundersame Fruchtbarkeit', grad: 'IV' },
+  { gottheit: 'Tsa', name: 'Wundersame Blütenpracht', grad: 'I' },
   // Zwölfgötterkult
   { gottheit: 'Zwölfgötterkult', name: 'Eidsegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Exkommunikation', grad: 'III' },
@@ -1070,6 +1084,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Tiergestalt', grad: 'III' },
   { gottheit: 'Zwölfgötterkult', name: 'Tranksegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Visionssuche', grad: 'III' },
+  { gottheit: 'Zwölfgötterkult', name: 'Weisheitssegen', grad: 'I' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
