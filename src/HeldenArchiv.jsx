@@ -808,6 +808,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Boron', name: 'Noionas Zuspruch', grad: 'III' },
   { gottheit: 'Boron', name: 'Ruf in Borons Arme', grad: 'II' },
   { gottheit: 'Boron', name: 'Ruf zur Ruhe', grad: 'I' },
+  { gottheit: 'Boron', name: 'Salbung der Heiligen Noiona', grad: 'III' },
+  { gottheit: 'Boron', name: 'Schlaf der Gesegneten', grad: 'I' },
   // Efferd
   { gottheit: 'Efferd', name: 'Anrufung der Winde', grad: 'II' },
   { gottheit: 'Efferd', name: 'Anrufung Nuiannas', grad: 'III' },
@@ -822,9 +824,16 @@ const LITURGY_TYPES = [
   { gottheit: 'Efferd', name: 'Mannschaftssegen', grad: 'III' },
   { gottheit: 'Efferd', name: 'Quellsegen', grad: 'III' },
   { gottheit: 'Efferd', name: 'Ruf der Gefährten', grad: 'II' },
+  { gottheit: 'Efferd', name: 'Schiffssegen', grad: 'IV' },
   // Firun
   { gottheit: 'Firun', name: 'Firuns Einsicht', grad: 'IV' },
   { gottheit: 'Firun', name: 'Jagdglück', grad: 'III' },
+  { gottheit: 'Firun', name: 'Schneesturm/Eissturm', grad: 'V' },
+  // Himmelswölfe
+  { gottheit: 'Himmelswölfe', name: 'Gorfangs Fluch', grad: 'IV' },
+  { gottheit: 'Himmelswölfe', name: 'Grispelz Ackersegen', grad: 'III' },
+  { gottheit: 'Himmelswölfe', name: 'Grispelz Fruchtbarkeit', grad: 'IV' },
+  { gottheit: 'Himmelswölfe', name: 'Schwitzhütte', grad: 'V' },
   // Hesinde
   { gottheit: 'Hesinde', name: 'Argelions bannende Hand', grad: 'V' },
   { gottheit: 'Hesinde', name: 'Argelions Mantel', grad: 'III' },
@@ -835,10 +844,15 @@ const LITURGY_TYPES = [
   { gottheit: 'Hesinde', name: 'Cereborns Handreichung', grad: 'II' },
   { gottheit: 'Hesinde', name: 'Hesindes Fingerzeig', grad: 'III' },
   { gottheit: 'Hesinde', name: 'Ingalfs Alchimie', grad: 'IV' },
-  // HSzint
-  { gottheit: 'HSzint', name: 'Bindung der Schlange', grad: 'II' },
-  { gottheit: 'HSzint', name: 'Elementwandlung', grad: 'II' },
-  { gottheit: 'HSzint', name: 'Gift der Erkenntnis', grad: 'II' },
+  { gottheit: 'Hesinde', name: 'Schlangenstab', grad: 'II' },
+  { gottheit: 'Hesinde', name: 'Schrifttum ferner Lande', grad: 'III' },
+  // HRanga
+  { gottheit: 'Hranga', name: 'Alte Schuppen', grad: 'III' },
+  { gottheit: 'HRanga', name: 'Bindung der Schlange', grad: 'II' },
+  { gottheit: 'HRanga', name: 'Eidechsenhaut', grad: 'III' },
+  { gottheit: 'HRanga', name: 'Elementwandlung', grad: 'II' },
+  { gottheit: 'HRanga', name: 'Gift der Erkenntnis', grad: 'II' },
+  { gottheit: 'HRanga', name: 'Schutz des Geleges', grad: 'II' },
   // Ifirn
   { gottheit: 'Ifirn', name: 'Geteiltes Leid', grad: 'II' },
   { gottheit: 'Ifirn', name: 'Hilfe in der Not', grad: 'II' },
@@ -908,6 +922,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Phex', name: 'Phexens Schatten', grad: 'V' },
   { gottheit: 'Phex', name: 'Phexens Sternenwurf', grad: 'IV' },
   { gottheit: 'Phex', name: 'Phexens wunderbare Verständigung', grad: 'II' },
+  { gottheit: 'Phex', name: 'Schattenlarve', grad: 'VI' },
   // Praios
   { gottheit: 'Praios', name: 'Arcanum Interdictum', grad: 'VI' },
   { gottheit: 'Praios', name: 'Blendstrahl aus Alveran', grad: 'I' },
@@ -922,6 +937,7 @@ const LITURGY_TYPES = [
   { gottheit: 'Praios', name: 'Praios Magiebann', grad: 'IV' },
   { gottheit: 'Praios', name: 'Praios Mahnung', grad: 'III' },
   { gottheit: 'Praios', name: 'Purgation', grad: 'III' },
+  { gottheit: 'Praios', name: 'Sankt Gilborns Bannfluch', grad: 'V' },
   // Rahja
   { gottheit: 'Rahja', name: 'Ascandears Hingabe', grad: 'III' },
   { gottheit: 'Rahja', name: 'Dorlens Verbrüderung', grad: 'VI' },
@@ -956,9 +972,6 @@ const LITURGY_TYPES = [
   { gottheit: 'Tairach', name: 'Entzug des Wissens', grad: 'II' },
   { gottheit: 'Tairach', name: 'Ewiges Wissen', grad: 'V' },
   { gottheit: 'Tairach', name: 'Geistermantel', grad: 'III' },
-  { gottheit: 'Tairach', name: 'Gorfangs Fluch', grad: 'IV' },
-  { gottheit: 'Tairach', name: 'Grispelz Ackersegen', grad: 'III' },
-  { gottheit: 'Tairach', name: 'Grispelz Fruchtbarkeit', grad: 'IV' },
   // Travia
   { gottheit: 'Travia', name: 'Der Gänsemutter warmes Nest', grad: 'II' },
   { gottheit: 'Travia', name: 'Dythlinds Wandeln im Feuer', grad: 'II' },
@@ -974,9 +987,6 @@ const LITURGY_TYPES = [
   { gottheit: 'Tsa', name: 'Flagge des Regenbogens', grad: 'III' },
   { gottheit: 'Tsa', name: 'Haut des Chamäleons', grad: 'III' },
   { gottheit: 'Tsa', name: 'Kirschblütenregen', grad: 'II' },
-  // Zsahh
-  { gottheit: 'Zsahh', name: 'Alte Schuppen', grad: 'III' },
-  { gottheit: 'Zsahh', name: 'Eidechsenhaut', grad: 'III' },
   // Zwölfgötterkult
   { gottheit: 'Zwölfgötterkult', name: 'Eidsegen', grad: 'I' },
   { gottheit: 'Zwölfgötterkult', name: 'Exkommunikation', grad: 'III' },
@@ -1000,6 +1010,8 @@ const LITURGY_TYPES = [
   { gottheit: 'Zwölfgötterkult', name: 'Objektweihe', grad: 'II' },
   { gottheit: 'Zwölfgötterkult', name: 'Ordination', grad: 'IV' },
   { gottheit: 'Zwölfgötterkult', name: 'Prophezeiung', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Schutzsegen', grad: 'I' },
+  { gottheit: 'Zwölfgötterkult', name: 'Seelenprüfung', grad: 'III' },
 ];
 
 // Liturgy Steigerungskategorie scales with the liturgy's Grad: higher Grad
