@@ -1205,6 +1205,24 @@ const VORTEIL_TYPES = [
 // Common DSA 4.1 Nachteile grouped by category. gp = the GP the disadvantage
 // is worth (returned at creation; in Steigern mode taking one refunds AP at 1:1).
 const NACHTEIL_TYPES = [
+  // Klerikal 
+  { kategorie: 'Klerikal', name: 'Agrimothwahn', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Autoritätsgläubig', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Blutdurst', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Brünstigkeit', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Charyptophilie', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Eingeschränkte Elementarnähe', gp: '3' },
+  { kategorie: 'Klerikal', name: 'Geiz', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Gerechtigkeitswahn', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Grössenwahn', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Grausamkeit', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Herrschsucht', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Jagdfieber', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Konstruktionswahn', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Krankhafte Nekromantie', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Landangst', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Madas Fluch', gp: '1', levelled: true },
+  { kategorie: 'Klerikal', name: 'Mondsüchtig', gp: '3' },
   // Körperlich 
   { kategorie: 'Körperlich', name: 'Albino', gp: '7' },
   { kategorie: 'Körperlich', name: 'Einarmig', gp: '15' },
