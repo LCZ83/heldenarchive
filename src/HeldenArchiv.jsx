@@ -1961,7 +1961,7 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
   },
-   {
+  {
     name: 'Svellttal', gp: 9, le: 1, au: 2, ae: 0, mr: 0,
     eigenschaften: {},
     talente: { 'Bogen': 1, 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 1, 'Ringen': 1, 'Speere': 1, 'Athletik': 1, 
@@ -1973,6 +1973,28 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
   },
+  {
+    name: 'Yaquirien: Almada', gp: 6, le: 1, au: 2, ae: 0, mr: 0,
+    eigenschaften: {},
+    talente: { 'Dolche & Kleinwaffen': 1, 'Fechtwaffen': 1, 'Infanteriewaffen': 1, 'Raufen': 1, 'Säbel': 1, 'Schwimmen': 1, 'Tanzen': 1,
+             'Reiten': 2, 'Zechen': 1, 'Etikette': 1, 'Gassenwissen': 1, 'Menschenkenntnis': 1, 'Überreden': 1, 'Geschichtswissen': 1, 
+             'Götter & Kulte': 1, 'Rechnen': 1, 'Sagen & Legenden': 2, 'Sprachen [Muttersprache]': 5, 'Sprachen [Fremdsprache]': 5, 
+             'Abrichten': 1, 'Musizieren': 1},
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+   },
+   {
+    name: 'Yaquirien: Horasreich', gp: 5, le: 1, au: 2, ae: 0, mr: 0,
+    eigenschaften: {},
+    talente: { 'Dolche & Kleinwaffen': 1, 'Fechtwaffen': 1, 'Infanteriewaffen': 1, 'Raufen': 1, 'Armbrust': 1, 'Schwimmen': 1, 'Tanzen': 1,
+             'Etikette': 2, 'Gassenwissen': 2, 'Menschenkenntnis': 2, 'Überreden': 1, 'Geschichtswissen': 1, 
+             'Götter & Kulte': 1, 'Rechnen': 2, 'Sagen & Legenden': 2, 'Sprachen [Muttersprache]': 5, 'Sprachen [Fremdsprache]': 5, 
+             'Mechanik': 1, 'Rechtskunde': 1, 'Lesen/Schreiben [Schrift]': 2},
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
