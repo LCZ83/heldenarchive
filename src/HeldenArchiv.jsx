@@ -1951,6 +1951,16 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: ['Meister der Improvisation'],
   },
+  {
+    name: 'Bornland', gp: 0, le: 0, au: 0, ae: 0, mr: 0,
+    eigenschaften: {},
+    talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 1, 'Wurfmesser': 1, 'Tanzen': 1, 'Zechen': 2, 'Etikette': 1, 'Menschenkenntnis': 1,
+             'Orientierung': 1, 'Wildnisleben': 2, 'Götter & Kulte': 1, 'Sagen & Legenden': 2, 'Sprachen [Muttersprache]': 2, 
+             'Sprachen [Fremdsprache]': 2, 'Lederarbeiten': 1 },
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+  },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
