@@ -1961,6 +1961,18 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
   },
+   {
+    name: 'Svellttal', gp: 9, le: 1, au: 2, ae: 0, mr: 0,
+    eigenschaften: {},
+    talente: { 'Bogen': 1, 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 1, 'Ringen': 1, 'Speere': 1, 'Athletik': 1, 
+             'Körperbeherrschung': 1, 'Schleichen': 1, 'Schwimmen': 1, 'Selbstbeherrschung': 1, 'Sich Verstecken': 1, 'Zechen': 1,
+             'Fährtensuchen': 1, 'Fallenstellen': 1, 'Orientierung': 1, 'Wildnisleben': 2, 'Pflanzenkunde': 1, 'Sagen & Legenden': 2,
+             'Tierkunde': 1, 'Sprachen [Muttersprache]': 4, 'Sprachen [Fremdsprache]': 4, 'Heilkunde Wunden': 1, 'Holzbearbeitung': 2, 
+             'Lederarbeiten': 1, 'Schneidern': 1},
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+  },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
