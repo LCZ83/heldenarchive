@@ -1920,9 +1920,11 @@ function rasseTalentText(r) {
 // and stays selectable. Placeholder set of three; edit and extend freely.
 const KULTUR_PROFILE = [
   {
-    name: 'Mittelreich', gp: 3, le: 0, au: 0, ae: 0, mr: 0,
+    name: 'Garetien', gp: 0, le: 0, au: 0, ae: 0, mr: 0,
     eigenschaften: {},
-    talente: { 'Götter & Kulte': 1, 'Rechnen': 1, 'Sagen & Legenden': 1, 'Fahrzeug Lenken': 1 },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Infanteriewaffen': 1, 'Raufen': 1, 'Zechen': 1, 'Etikette': 1, 'Gassenwissen': 1, 
+               'Menschenkenntnis': 1, 'Götter & Kulte': 1, 'Heraldik': 1, 'Sagen & Legenden': 2,'Sprachen [Muttersprache]': 1,
+             'Sprachen [Fremdsprache]': 3},
     vorteile: [],
     nachteile: [],
     sonderfertigkeiten: [],
