@@ -2038,6 +2038,16 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
    },
+   {
+    name: 'Mhanadistan', gp: 1, le: 0, au: 0, ae: 0, mr: 0,
+    eigenschaften: {  },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 1, 'Ringen': 1, 'Tanzen': 1, 'Etikette': 1, 'Menschenkenntnis': 1, 'Überreden': 2, 
+             'Brettspiel': 1, 'Götter & Kulte': 1, 'Sagen & Legenden': 3, 'Sprachen [Muttersprache]': 1, 'Sprachen [Fremdsprache]': 1, 
+             'Lederarbeiten': 1 },
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
