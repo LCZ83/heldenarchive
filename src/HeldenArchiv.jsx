@@ -2058,6 +2058,29 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
    },
+   {
+    name: 'Novadis (Mann)', gp: 7, le: 0, au: 2, ae: 0, mr: 0,
+    eigenschaften: { MU: 1 },
+    talente: { 'Bogen': 1, 'Dolche & Kleinwaffen': 1, 'Lanzenreiten': 1, 'Raufen': 1, 'Ringen': 1, 'Säbel': 1, 'Speere': 1, 'Wurfspeere': 1,
+             'Athletik': 1, 'Körperbeherrschung': 1, 'Reiten': 3, 'Schwimmen': -1, 'Sinnesschärfe': 1, 'Tanzen': 1, 'Orientierung': 3,
+             'Wildnisleben': 1, 'Brettspiel': 2, 'Götter & Kulte': 1, 'Rechnen': 1, 'Rechtskunde': 1, 'Sagen & Legenden': 1, Schätzen': 1,
+             'Sternenkunde': 1, 'Sprachen [Muttersprache]': 1, 'Boote Fahren': -1},
+    vorteile: ['Hitzeresistenz', 'Richtungssinn'],
+    nachteile: [{name: 'Raumangst', wert: 5}, 'Speisegebote'],
+    sonderfertigkeiten: ['Wüstenkundig'],
+   },
+  {
+    name: 'Novadis (Frau)', gp: 9, le: 0, au: 1, ae: 0, mr: 0,
+    eigenschaften: {  },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 2,  'Athletik': 1, 'Körperbeherrschung': 2, 'Reiten': 2, 'Schleichen': 1, 'Schwimmen': -1, 
+             'Selbstbeherrschung': 1, 'Sich Verstecken': 1, 'Sinnesschärfe': 1, 'Tanzen': 3, 'Orientierung': 3, 'Wildnisleben': 1, 
+             'Brettspiel': 3, 'Götter & Kulte': 1, 'Rechnen': 1, 'Rechtskunde': 1, 'Sagen & Legenden': 1, Schätzen': 1, 'Sternenkunde': 1, 
+             'Sprachen [Muttersprache]': 1, 'Lehren': 1, 'Überreden': 1, 'Boote Fahren': -1, 'Heilkunde Gift': 1, 'Heilkunde Krankheit': 1, 
+             'Heilkunde Wunden': 2, 'Holzbearbeitung': 1, 'Lederarbeiten': 2, 'Schneidern': 1 },
+    vorteile: ['Hitzeresistenz', 'Richtungssinn'],
+    nachteile: [{name: 'Raumangst', wert: 5}, 'Speisegebote'],
+    sonderfertigkeiten: ['Wüstenkundig'],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
