@@ -2048,6 +2048,16 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: [],
    },
+   {
+    name: 'Tulamidische Stadtstaaten', gp: 5, le: 0, au: 0, ae: 0, mr: 1,
+    eigenschaften: {  },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 1, 'Ringen': 2, 'Säbel': 1, 'Schleichen': 1, 'Sich Verstecken': 1, 'Tanzen': 1,
+             'Etikette': 1, 'Gassenwissen': 1, 'Sich Verkleiden': 1, 'Überreden': 1, 'Geschichtswissen': 1, 'Schätzen': 2, 'Rechnen': 1,
+             'Rechtskunde': 1, 'Sagen & Legenden': 2, 'Sprachen [Muttersprache]': 1, 'Sprachen [Fremdsprache]': 1 },
+    vorteile: [],
+    nachteile: [],
+    sonderfertigkeiten: [],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
