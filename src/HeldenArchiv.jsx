@@ -2006,6 +2006,16 @@ const KULTUR_PROFILE = [
     nachteile: [],
     sonderfertigkeiten: ['Meereskundig'],
    },
+   {
+    name: 'Amazonenburg', gp: 9, le: 1, au: 3, ae: 0, mr: 0,
+    eigenschaften: { KO: 1 },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 2, 'Ringen': 2, 'Stäbe': 2, 'Athletik': 2,  Körperbeherrschung': 3, 'Reiten': 3,
+             'Selbstbeherrschung': 3, 'Etikette': 1, 'Gassenwissen': -2, 'Geschichtswissen': 1,  'Götter & Kulte': 1, 'Heraldik': 1,
+             'Kriegskunst': 2, 'Sprachen [Muttersprache]': 1, 'Holzbearbeitung': 1, 'Lederarbeiten': 1},
+    vorteile: [],
+    nachteile: ['Prinzipientreue'],
+    sonderfertigkeiten: [],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
