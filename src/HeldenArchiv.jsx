@@ -2094,8 +2094,8 @@ const KULTUR_PROFILE = [
     sonderfertigkeiten: ['Gebirgskundig'],
    },
    {
-    name: 'Zahoris', gp: 5, le: 0, au: 0, ae: 0, mr: 1,
-    eigenschaften: { MU: 2, KL: -1, KO: 1 },
+    name: 'Zahoris', gp: 5, le: 0, au: 0, ae: 0, mr: -1,
+    eigenschaften: { CH: 1 },
     talente: { 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 1,  'Ringen': 1, 'Wurfmesser': 1, 'Körperbeherrschung': 2, 'Schleichen': 1,
              'Sich Verstecken': 1, 'Singen': 1, 'Tanzen': 1, 'Betören': 1, 'Menschenkenntnis': 1, 'Sich Verkleiden': 1, 'Überreden': 2, 
              'Orientierung': 1, 'Wildnisleben': 1, 'Götter & Kulte': 1, 'Geographie': 1, 'Sagen & Legenden': 2, 'Schätzen': 1, 'Sternkunde': 1,
@@ -2103,6 +2103,16 @@ const KULTUR_PROFILE = [
              'Lederarbeiten': 1, 'Schneidern': 1 },
     vorteile: [ ],
     nachteile: [ ],
+    sonderfertigkeiten: [ ],
+   },
+   {
+    name: 'Thorwal', gp: 6, le: 0, au: 2, ae: 0, mr: 0,
+    eigenschaften: { },
+    talente: { 'Hiebwaffen': 1, 'Raufen': 2,  'Wurfbeile': 2, 'Athletik': 1, 'Körperbeherrschung': 1, 'Schwimmen': 3, 'Zechen': 3,
+             'Fesseln': 1, 'Fischen & Angeln': 3, 'Orientierung': 3, 'Seefischerei': 1, 'Götter & Kulte': 1, 'Sagen & Legenden': 4, 
+             'Sternkunde': 1, 'Sprachen [Muttersprache]': 1, 'Sprachen [Fremdsprache]': 1, 'Boote Fahren': 2, 'Holzbearbeitung': 1 },
+    vorteile: [ ],
+    nachteile: [{name: 'Aberglaube', wert: 5}],
     sonderfertigkeiten: [ ],
    },
 ];
