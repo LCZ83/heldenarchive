@@ -2069,7 +2069,7 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Raumangst', wert: 5}, 'Speisegebote'],
     sonderfertigkeiten: ['Wüstenkundig'],
    },
-  {
+   {
     name: 'Novadis (Frau)', gp: 9, le: 0, au: 1, ae: 0, mr: 0,
     eigenschaften: {  },
     talente: { 'Dolche & Kleinwaffen': 1, 'Raufen': 2,  'Athletik': 1, 'Körperbeherrschung': 2, 'Reiten': 2, 'Schleichen': 1, 'Schwimmen': -1, 
@@ -2081,7 +2081,7 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Raumangst', wert: 5}, 'Speisegebote'],
     sonderfertigkeiten: ['Wüstenkundig'],
    },
-  {
+   {
     name: 'Ferkinas', gp: 12, le: 1, au: 5, ae: 0, mr: -2,
     eigenschaften: { MU: 2, KL: -1, KO: 1 },
     talente: { 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 2,  'Ringen': 2, 'Athletik': 1, 'Klettern': 2, 'Körperbeherrschung': 2, 
@@ -2092,6 +2092,18 @@ const KULTUR_PROFILE = [
     vorteile: [ ],
     nachteile: [{name: 'Rachsucht', wert: 5}, 'Randgruppe'],
     sonderfertigkeiten: ['Gebirgskundig'],
+   },
+   {
+    name: 'Zahoris', gp: 5, le: 0, au: 0, ae: 0, mr: 1,
+    eigenschaften: { MU: 2, KL: -1, KO: 1 },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 1,  'Ringen': 1, 'Wurfmesser': 1, 'Körperbeherrschung': 2, 'Schleichen': 1,
+             'Sich Verstecken': 1, 'Singen': 1, 'Tanzen': 1, 'Betören': 1, 'Menschenkenntnis': 1, 'Sich Verkleiden': 1, 'Überreden': 2, 
+             'Orientierung': 1, 'Wildnisleben': 1, 'Götter & Kulte': 1, 'Geographie': 1, 'Sagen & Legenden': 2, 'Schätzen': 1, 'Sternkunde': 1,
+             'Sprachen [Muttersprache]': 4, 'Sprachen [Fremdsprache]': 4, 'Fahrzeuge Lenken': 2, 'Heilkunde Wunden': 1, 'Holzbearbeitung': 1, 
+             'Lederarbeiten': 1, 'Schneidern': 1 },
+    vorteile: [ ],
+    nachteile: [ ],
+    sonderfertigkeiten: [ ],
    },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
