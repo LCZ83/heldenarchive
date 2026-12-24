@@ -2081,6 +2081,18 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Raumangst', wert: 5}, 'Speisegebote'],
     sonderfertigkeiten: ['Wüstenkundig'],
    },
+  {
+    name: 'Ferkinas', gp: 12, le: 1, au: 5, ae: 0, mr: -2,
+    eigenschaften: { MU: 2, KL: -1, KO: 1 },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 2,  'Ringen': 2, 'Athletik': 1, 'Klettern': 2, 'Körperbeherrschung': 2, 
+             'Reiten': 1, 'Selbstbeherrschung': 2, 'Sinnesschärfe': 1, 'Fährtensuchen': 2, 'Fallenstellen': 1,  'Wildnisleben': 3,
+             'Orientierung': 2, 'Wettervorhersage': 1, 'Gesteinskunde': 1, 'Götter & Kulte': 1, 'Pflanzenkunde': 1, 'Sagen & Legenden': 2,
+             'Sternkunde': 1, 'Tierkunde': 1, 'Sprachen [Muttersprache]': 1, 'Sprachen [Fremdsprache]': 1, 'Heilkunde Wunden': 1, 
+             'Holzbearbeitung': 1, 'Lederarbeiten': 1 },
+    vorteile: [ ],
+    nachteile: [{name: 'Rachsucht', wert: 5}, 'Randgruppe'],
+    sonderfertigkeiten: ['Gebirgskundig'],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
