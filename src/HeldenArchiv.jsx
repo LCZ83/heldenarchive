@@ -2115,6 +2115,17 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Aberglaube', wert: 5}],
     sonderfertigkeiten: [ ],
    },
+   {
+    name: 'Gjalskerländer', gp: 11, le: 0, au: 5, ae: 0, mr: 0,
+    eigenschaften: { KO: 1 },
+    talente: { 'Hiebwaffen': 2, 'Raufen': 2,  'Ringen': 3, 'Speere': 2, 'Zweihand-Hiebwaffen': 1, 'Athletik': 2, 'Körperbeherrschung': 1, 
+             'Klettern': 1, 'Schwimmen': 1, 'Sinnesschärfe': 1, 'Fährtensuchen': 2, 'Fallenstellen': 1, 'Fischen & Angeln': 1, 
+             'Orientierung': 2, 'Wettervorhersage': 1, 'Wildnisleben': 3, 'Götter & Kulte': 2, 'Sagen & Legenden': 2, 'Sprachen [Muttersprache]': 4, 
+             'Sprachen [Fremdsprache]': 4, 'Heilkunde Wunden': 1, 'Holzbearbeitung': 1, 'Lederarbeiten': 1},
+    vorteile: ['Kälteresistenz'],
+    nachteile: [{name: 'Meeresangst', wert: 5}, {name: 'Totenangst', wert: 5}],
+    sonderfertigkeiten: [ ],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
