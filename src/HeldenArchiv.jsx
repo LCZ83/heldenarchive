@@ -2126,6 +2126,17 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Meeresangst', wert: 5}, {name: 'Totenangst', wert: 5}],
     sonderfertigkeiten: [ ],
    },
+   {
+    name: 'Fjarninger', gp: 11, le: 2, au: 6, ae: 0, mr: -1,
+    eigenschaften: { MU: 1, KL: -1, KO: 1, KK: 1 },
+    talente: { 'Hiebwaffen': 1, 'Raufen': 1,  'Ringen': 2, 'Wurfspeere': 1, 'Zweihand-Hiebwaffen': 2, 'Athletik': 1, 'Körperbeherrschung': 2, 
+             'Klettern': 2, 'Schwimmen': -2, 'Selbstbeherrschung': 2, 'Sinnesschärfe': 1, 'Skifahren': 1, 'Zechen': -1, 'Fährtensuchen': 1, 
+             'Orientierung': 3, 'Wildnisleben': 4, 'Götter & Kulte': 1, 'Sagen & Legenden': 1, 'Tierkunde': 1, 'Sprachen [Muttersprache]': 4, 
+             'Sprachen [Fremdsprache]': 4, 'Heilkunde Wunden': 1, 'Holzbearbeitung': 1, 'Lederarbeiten': 1},
+    vorteile: ['Kälteresistenz', 'Balance', 'Richtungssinn'],
+    nachteile: [{name: 'Aberglaube', wert: 5}, {name: 'Meeresangst', wert: 5}],
+    sonderfertigkeiten: ['Eiskundig', 'Gebirgskundig' ],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
