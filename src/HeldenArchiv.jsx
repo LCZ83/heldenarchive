@@ -2137,6 +2137,18 @@ const KULTUR_PROFILE = [
     nachteile: [{name: 'Aberglaube', wert: 5}, {name: 'Meeresangst', wert: 5}],
     sonderfertigkeiten: ['Eiskundig', 'Gebirgskundig' ],
    },
+   {
+    name: 'Dschungelstämme', gp: 12, le: 0, au: 0, ae: 0, mr: 0,
+    eigenschaften: { },
+    talente: { 'Dolche & Kleinwaffen': 1, 'Hiebwaffen': 1, 'Raufen': 2,  'Ringen': 2, 'Speere': 2, 'Körperbeherrschung': 2, 'Klettern': 2, 
+             'Schwimmen': 1, 'Sich Verstecken': 3, 'Sinnesschärfe': 2, 'Schleichen': 3, 'Zechen': -2, 'Tanzen': 1, 'Fährtensuchen': 4, 
+             'Fallenstellen': 1, 'Orientierung': 3, 'Wildnisleben': 5, 'Sich Verkleiden': -1, 'Götter & Kulte': 1, 'Sagen & Legenden': 1, 
+             'Tierkunde': 4, 'Pflanzenkunde': 4, 'Sprachen [Muttersprache]': 3, 'Sprachen [Fremdsprache]': 3, 'Heilkunde Wunden': 1, 
+             'Holzbearbeitung': 1, 'Lederarbeiten': 1, 'Heilkunde Gift': 1, 'Boote Fahren': 1, 'Malen/Zeichnen': 1},
+    vorteile: ['Dschungelkundig'],
+    nachteile: [{name: 'Aberglaube', wert: 5}, {name: 'Meeresangst', wert: 5}, {name: 'Eitelkeit', wert: 5}, {name: 'Neugier', wert: 5}],
+    sonderfertigkeiten: ['Eiskundig', 'Gebirgskundig' ],
+   },
 ];
 const KULTUR_NAMEN = KULTUR_PROFILE.map((k) => k.name);
 function findKultur(name) {
